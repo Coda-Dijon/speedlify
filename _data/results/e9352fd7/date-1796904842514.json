@@ -1,0 +1,66 @@
+{
+  "url": "https://www.coda.school/blog",
+  "requestedUrl": "https://www.coda.school/blog",
+  "timestamp": 1796904958950,
+  "ranks": {
+    "hundos": 1,
+    "performance": 1,
+    "accessibility": 3,
+    "cumulative": 1
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 0.69,
+    "accessibility": 1,
+    "bestPractices": 0.75,
+    "seo": 0.92,
+    "total": 336
+  },
+  "firstContentfulPaint": 2482.4536000000003,
+  "speedIndex": 3497.063758372378,
+  "largestContentfulPaint": 2864.8672,
+  "totalBlockingTime": 1025.5,
+  "cumulativeLayoutShift": 0.009319801834911594,
+  "timeToInteractive": 16957.097490000004,
+  "maxPotentialFirstInputDelay": 376,
+  "timeToFirstByte": 16.741,
+  "weight": {
+    "summary": "105 requests • 2.1 MiB",
+    "total": 2193366,
+    "image": 63542,
+    "imageCount": 10,
+    "script": 1902014,
+    "scriptCount": 57,
+    "document": 21252,
+    "font": 183173,
+    "fontCount": 5,
+    "stylesheet": 3355,
+    "stylesheetCount": 2,
+    "thirdParty": 2172114,
+    "thirdPartyCount": 20
+  },
+  "run": {
+    "number": 1,
+    "total": 1
+  },
+  "sidequests": {
+    "-weight.total": 1,
+    "+weight.total": 7,
+    "-weight.document": 1,
+    "+weight.document": 7,
+    "-weight.script": 2,
+    "+weight.script": 6,
+    "-weight.image": 2,
+    "+weight.image": 6,
+    "-weight.font": 1,
+    "+weight.font": 5,
+    "+weight.fontCount": 3,
+    "-timeToFirstByte": 4,
+    "-totalBlockingTime": 7,
+    "-largestContentfulPaint": 1
+  },
+  "axe": {
+    "passes": 794,
+    "violations": 4
+  }
+}
