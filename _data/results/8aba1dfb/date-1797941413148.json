@@ -1,0 +1,66 @@
+{
+  "url": "https://www.coda.school/formation-informatique",
+  "requestedUrl": "https://www.coda.school/formation-informatique",
+  "timestamp": 1797941473940,
+  "ranks": {
+    "hundos": 5,
+    "performance": 5,
+    "accessibility": 7,
+    "cumulative": 6
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 0.42,
+    "accessibility": 0.95,
+    "bestPractices": 0.75,
+    "seo": 0.92,
+    "total": 304
+  },
+  "firstContentfulPaint": 2534.7740000000003,
+  "speedIndex": 3715.6499731803306,
+  "largestContentfulPaint": 11192.003999999997,
+  "totalBlockingTime": 2423.0000000000036,
+  "cumulativeLayoutShift": 0.029010712258445998,
+  "timeToInteractive": 21867.189900000005,
+  "maxPotentialFirstInputDelay": 779,
+  "timeToFirstByte": 14.036999999999999,
+  "weight": {
+    "summary": "124 requests • 2.9 MiB",
+    "total": 3091466,
+    "image": 356793,
+    "imageCount": 16,
+    "script": 1937081,
+    "scriptCount": 57,
+    "document": 31722,
+    "font": 732456,
+    "fontCount": 7,
+    "stylesheet": 3355,
+    "stylesheetCount": 2,
+    "thirdParty": 3059744,
+    "thirdPartyCount": 20
+  },
+  "run": {
+    "number": 1,
+    "total": 1
+  },
+  "sidequests": {
+    "-weight.total": 5,
+    "+weight.total": 3,
+    "-weight.document": 4,
+    "+weight.document": 4,
+    "-weight.script": 2,
+    "+weight.script": 6,
+    "-weight.image": 4,
+    "+weight.image": 4,
+    "-weight.font": 6,
+    "+weight.font": 1,
+    "+weight.fontCount": 1,
+    "-timeToFirstByte": 4,
+    "-totalBlockingTime": 3,
+    "-largestContentfulPaint": 7
+  },
+  "axe": {
+    "passes": 1289,
+    "violations": 10
+  }
+}
