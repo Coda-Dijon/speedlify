@@ -1,0 +1,66 @@
+{
+  "url": "https://www.coda.school/campus/dijon",
+  "requestedUrl": "https://www.coda.school/campus/dijon",
+  "timestamp": 1798200717301,
+  "ranks": {
+    "hundos": 4,
+    "performance": 5,
+    "accessibility": 4,
+    "cumulative": 4
+  },
+  "lighthouse": {
+    "version": "12.8.2",
+    "performance": 0.44,
+    "accessibility": 0.97,
+    "bestPractices": 0.75,
+    "seo": 0.92,
+    "total": 308
+  },
+  "firstContentfulPaint": 2239.0136999999995,
+  "speedIndex": 4093.4610527515424,
+  "largestContentfulPaint": 8813.558549999998,
+  "totalBlockingTime": 1799.0000000000036,
+  "cumulativeLayoutShift": 0.03398287325399094,
+  "timeToInteractive": 21984.88930000001,
+  "maxPotentialFirstInputDelay": 588,
+  "timeToFirstByte": 8.194,
+  "weight": {
+    "summary": "143 requests • 3.3 MiB",
+    "total": 3484561,
+    "image": 1071575,
+    "imageCount": 42,
+    "script": 2141873,
+    "scriptCount": 58,
+    "document": 40111,
+    "font": 202126,
+    "fontCount": 6,
+    "stylesheet": 3355,
+    "stylesheetCount": 2,
+    "thirdParty": 3444450,
+    "thirdPartyCount": 19
+  },
+  "run": {
+    "number": 1,
+    "total": 1
+  },
+  "sidequests": {
+    "-weight.total": 6,
+    "+weight.total": 2,
+    "-weight.document": 6,
+    "+weight.document": 2,
+    "-weight.script": 7,
+    "+weight.script": 1,
+    "-weight.image": 7,
+    "+weight.image": 1,
+    "-weight.font": 2,
+    "+weight.font": 5,
+    "+weight.fontCount": 2,
+    "-timeToFirstByte": 2,
+    "-totalBlockingTime": 4,
+    "-largestContentfulPaint": 6
+  },
+  "axe": {
+    "passes": 2606,
+    "violations": 5
+  }
+}
